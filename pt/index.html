@@ -6,6 +6,10 @@
 <title>Suporte · Meow Wishes</title>
 <meta name="description" content="Todo gato tem um desejo. Coloque-os de um jeito que todos fiquem felizes.">
 <link rel="icon" href="/meow-wishes/icon.png">
+<meta property="og:title" content="Meow Wishes">
+<meta property="og:description" content="Todo gato tem um desejo. Coloque-os de um jeito que todos fiquem felizes.">
+<meta property="og:image" content="https://oykuky.github.io/meow-wishes/img/pt/puzzle-landscape.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
 <style>
@@ -37,6 +41,17 @@ details{border-top:1px solid var(--line);padding:12px 0}
 details:first-of-type{border-top:0}
 summary{font-weight:800;cursor:pointer}
 footer{max-width:760px;margin:0 auto;padding:0 16px 40px;color:var(--muted);font-size:15px}
+.cta{display:inline-flex;align-items:center;gap:8px;margin:18px 0 4px;padding:14px 28px 17px;border-radius:999px;background:linear-gradient(#EF7A90,var(--primary));color:#fff;font-weight:900;font-size:19px;text-decoration:none;box-shadow:inset 0 -5px 0 #C44860,0 10px 22px rgba(217,86,111,.35)}
+.cta:active{transform:translateY(2px)}
+.banner{display:block;width:100%;height:auto;aspect-ratio:1200/628;border-radius:26px;margin:12px 0 8px;box-shadow:0 12px 30px rgba(184,115,95,.22)}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:8px 0 0}
+.gallery img{display:block;width:100%;height:auto;aspect-ratio:4/5;border-radius:22px;box-shadow:0 8px 22px rgba(184,115,95,.2);background:var(--soft)}
+@media (max-width:600px){
+  .gallery{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:78%;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 16px 14px;margin:8px -16px 0;scrollbar-width:none}
+  .gallery::-webkit-scrollbar{display:none}
+  .gallery img{scroll-snap-align:center}
+  .banner{border-radius:20px}
+}
 </style>
 </head>
 <body>
@@ -45,7 +60,11 @@ footer{max-width:760px;margin:0 auto;padding:0 16px 40px;color:var(--muted);font
 <nav><a href="/meow-wishes/pt/">Suporte</a><a href="/meow-wishes/pt/privacy/">Privacidade</a></nav>
 </header>
 <main>
-<div class="hero"><img src="/meow-wishes/icon.png" alt="Meow Wishes"><h1>Meow Wishes</h1><p class="tag">Todo gato tem um desejo. Coloque-os de um jeito que todos fiquem felizes.</p></div>
+<div class="hero"><img src="/meow-wishes/icon.png" alt="Meow Wishes"><h1>Meow Wishes</h1><p class="tag">Todo gato tem um desejo. Coloque-os de um jeito que todos fiquem felizes.</p>
+<a class="cta" href="https://apps.apple.com/app/id6840020157">Baixar na App Store</a></div>
+<img class="banner" src="/meow-wishes/img/pt/puzzle-landscape.webp" width="1200" height="628" alt="Meow Wishes – Exercite a mente">
+<h2>Por dentro do café</h2>
+<div class="gallery"><img src="/meow-wishes/img/pt/puzzle-portrait.webp" width="720" height="900" loading="lazy" alt="Exercite a mente – Coloque cada gato na almofada certa"><img src="/meow-wishes/img/pt/win-portrait.webp" width="720" height="900" loading="lazy" alt="Resolva o desafio – Deixe todos os gatos felizes"><img src="/meow-wishes/img/pt/dressup-portrait.webp" width="720" height="900" loading="lazy" alt="Vista seus gatos – Coroas, laços e maquiagem"></div>
 <div class="card"><h2>Precisa de ajuda?</h2><p>Escreva para <a href="mailto:hello.manifiora@gmail.com">hello.manifiora@gmail.com</a> — normalmente respondemos em poucos dias. Se a sua dúvida for sobre um quebra-cabeça, informe o modelo do seu dispositivo e o número da fase.</p></div>
 <div class="card"><h2>Perguntas</h2><details><summary>Como se joga?</summary><p>Arraste cada gato para uma almofada. Toque em um gato para ver os desejos dele: perto da janela, longe do aquário, ao lado de um amigo… “Ao lado” vale só para os quatro lados, não para as diagonais. Quando todos os gatos estão felizes, a fase está resolvida. Cada quebra-cabeça tem exatamente uma solução.</p></details><details><summary>Travei em uma fase.</summary><p>Toque na lâmpada: uma dica coloca um gato no lugar certo. Você ganha mais dicas e Patinhas concluindo fases e abrindo o presente diário.</p></details><details><summary>O que são Patinhas?</summary><p>Patinhas são moedas que você ganha jogando. Gaste-as na Loja com temas para o café, almofadas e roupinhas para seus gatos. Elas não podem ser compradas com dinheiro de verdade.</p></details><details><summary>Como mudo o idioma?</summary><p>Abra Ajustes (a engrenagem na tela inicial) → Idioma e escolha um dos oito idiomas ou “Idioma do dispositivo”.</p></details><details><summary>Vou perder meu progresso?</summary><p>Seu progresso fica salvo no seu dispositivo. Apagar o App apaga o jogo salvo, então mantenha-o instalado para manter seu café.</p></details></div>
 <p><a href="privacy/">Política de Privacidade</a></p>

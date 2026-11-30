@@ -6,6 +6,10 @@
 <title>Assistance · Meow Wishes</title>
 <meta name="description" content="Chaque chat a un souhait. Installe-les pour qu’ils soient tous heureux.">
 <link rel="icon" href="/meow-wishes/icon.png">
+<meta property="og:title" content="Meow Wishes">
+<meta property="og:description" content="Chaque chat a un souhait. Installe-les pour qu’ils soient tous heureux.">
+<meta property="og:image" content="https://oykuky.github.io/meow-wishes/img/fr/puzzle-landscape.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
 <style>
@@ -37,6 +41,17 @@ details{border-top:1px solid var(--line);padding:12px 0}
 details:first-of-type{border-top:0}
 summary{font-weight:800;cursor:pointer}
 footer{max-width:760px;margin:0 auto;padding:0 16px 40px;color:var(--muted);font-size:15px}
+.cta{display:inline-flex;align-items:center;gap:8px;margin:18px 0 4px;padding:14px 28px 17px;border-radius:999px;background:linear-gradient(#EF7A90,var(--primary));color:#fff;font-weight:900;font-size:19px;text-decoration:none;box-shadow:inset 0 -5px 0 #C44860,0 10px 22px rgba(217,86,111,.35)}
+.cta:active{transform:translateY(2px)}
+.banner{display:block;width:100%;height:auto;aspect-ratio:1200/628;border-radius:26px;margin:12px 0 8px;box-shadow:0 12px 30px rgba(184,115,95,.22)}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:8px 0 0}
+.gallery img{display:block;width:100%;height:auto;aspect-ratio:4/5;border-radius:22px;box-shadow:0 8px 22px rgba(184,115,95,.2);background:var(--soft)}
+@media (max-width:600px){
+  .gallery{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:78%;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 16px 14px;margin:8px -16px 0;scrollbar-width:none}
+  .gallery::-webkit-scrollbar{display:none}
+  .gallery img{scroll-snap-align:center}
+  .banner{border-radius:20px}
+}
 </style>
 </head>
 <body>
@@ -45,7 +60,11 @@ footer{max-width:760px;margin:0 auto;padding:0 16px 40px;color:var(--muted);font
 <nav><a href="/meow-wishes/fr/">Assistance</a><a href="/meow-wishes/fr/privacy/">Confidentialité</a></nav>
 </header>
 <main>
-<div class="hero"><img src="/meow-wishes/icon.png" alt="Meow Wishes"><h1>Meow Wishes</h1><p class="tag">Chaque chat a un souhait. Installe-les pour qu’ils soient tous heureux.</p></div>
+<div class="hero"><img src="/meow-wishes/icon.png" alt="Meow Wishes"><h1>Meow Wishes</h1><p class="tag">Chaque chat a un souhait. Installe-les pour qu’ils soient tous heureux.</p>
+<a class="cta" href="https://apps.apple.com/app/id6840020157">Télécharger sur l’App Store</a></div>
+<img class="banner" src="/meow-wishes/img/fr/puzzle-landscape.webp" width="1200" height="628" alt="Meow Wishes – Fais travailler ta tête">
+<h2>Un aperçu du café</h2>
+<div class="gallery"><img src="/meow-wishes/img/fr/puzzle-portrait.webp" width="720" height="900" loading="lazy" alt="Fais travailler ta tête – Installe chaque chat sur le bon coussin"><img src="/meow-wishes/img/fr/win-portrait.webp" width="720" height="900" loading="lazy" alt="Résous l’énigme – Rends tous les chats heureux"><img src="/meow-wishes/img/fr/dressup-portrait.webp" width="720" height="900" loading="lazy" alt="Habille tes chats – Couronnes, nœuds et maquillage"></div>
 <div class="card"><h2>Besoin d’aide ?</h2><p>Écris-nous à <a href="mailto:hello.manifiora@gmail.com">hello.manifiora@gmail.com</a> – nous répondons généralement en quelques jours. Si ta question porte sur un casse-tête, indique le modèle de ton appareil et le numéro du niveau.</p></div>
 <div class="card"><h2>Questions</h2><details><summary>Comment jouer ?</summary><p>Fais glisser chaque chat sur un coussin. Touche un chat pour voir ses souhaits : près de la fenêtre, loin du bocal à poissons, à côté d’un ami… « À côté » désigne uniquement les quatre côtés, pas les diagonales. Quand tous les chats sont heureux, le niveau est résolu. Chaque casse-tête a exactement une solution.</p></details><details><summary>Je suis bloqué à un niveau.</summary><p>Touche l’ampoule : un indice installe un chat à sa bonne place. Tu gagnes d’autres indices et des Pattes en terminant des niveaux et en ouvrant le cadeau du jour.</p></details><details><summary>Que sont les Pattes ?</summary><p>Les Pattes sont des pièces que tu gagnes en jouant. Dépense-les dans la Boutique pour des thèmes de café, des coussins et des tenues pour tes chats. Elles ne peuvent pas être achetées avec de l’argent réel.</p></details><details><summary>Comment changer de langue ?</summary><p>Ouvre Réglages (l’engrenage sur l’écran d’accueil) → Langue, puis choisis l’une des huit langues ou « Langue de l’appareil ».</p></details><details><summary>Vais-je perdre ma progression ?</summary><p>Ta progression est sauvegardée sur ton appareil. Supprimer l’App supprime la sauvegarde : garde-la installée pour conserver ton café.</p></details></div>
 <p><a href="privacy/">Politique de confidentialité</a></p>

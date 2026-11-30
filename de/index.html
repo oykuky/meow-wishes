@@ -6,6 +6,10 @@
 <title>Support · Meow Wishes</title>
 <meta name="description" content="Jede Katze hat einen Wunsch. Setz sie so, dass alle glücklich sind.">
 <link rel="icon" href="/meow-wishes/icon.png">
+<meta property="og:title" content="Meow Wishes">
+<meta property="og:description" content="Jede Katze hat einen Wunsch. Setz sie so, dass alle glücklich sind.">
+<meta property="og:image" content="https://oykuky.github.io/meow-wishes/img/de/puzzle-landscape.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
 <style>
@@ -37,6 +41,17 @@ details{border-top:1px solid var(--line);padding:12px 0}
 details:first-of-type{border-top:0}
 summary{font-weight:800;cursor:pointer}
 footer{max-width:760px;margin:0 auto;padding:0 16px 40px;color:var(--muted);font-size:15px}
+.cta{display:inline-flex;align-items:center;gap:8px;margin:18px 0 4px;padding:14px 28px 17px;border-radius:999px;background:linear-gradient(#EF7A90,var(--primary));color:#fff;font-weight:900;font-size:19px;text-decoration:none;box-shadow:inset 0 -5px 0 #C44860,0 10px 22px rgba(217,86,111,.35)}
+.cta:active{transform:translateY(2px)}
+.banner{display:block;width:100%;height:auto;aspect-ratio:1200/628;border-radius:26px;margin:12px 0 8px;box-shadow:0 12px 30px rgba(184,115,95,.22)}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:8px 0 0}
+.gallery img{display:block;width:100%;height:auto;aspect-ratio:4/5;border-radius:22px;box-shadow:0 8px 22px rgba(184,115,95,.2);background:var(--soft)}
+@media (max-width:600px){
+  .gallery{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:78%;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 16px 14px;margin:8px -16px 0;scrollbar-width:none}
+  .gallery::-webkit-scrollbar{display:none}
+  .gallery img{scroll-snap-align:center}
+  .banner{border-radius:20px}
+}
 </style>
 </head>
 <body>
@@ -45,7 +60,11 @@ footer{max-width:760px;margin:0 auto;padding:0 16px 40px;color:var(--muted);font
 <nav><a href="/meow-wishes/de/">Support</a><a href="/meow-wishes/de/privacy/">Datenschutz</a></nav>
 </header>
 <main>
-<div class="hero"><img src="/meow-wishes/icon.png" alt="Meow Wishes"><h1>Meow Wishes</h1><p class="tag">Jede Katze hat einen Wunsch. Setz sie so, dass alle glücklich sind.</p></div>
+<div class="hero"><img src="/meow-wishes/icon.png" alt="Meow Wishes"><h1>Meow Wishes</h1><p class="tag">Jede Katze hat einen Wunsch. Setz sie so, dass alle glücklich sind.</p>
+<a class="cta" href="https://apps.apple.com/app/id6840020157">Im App Store laden</a></div>
+<img class="banner" src="/meow-wishes/img/de/puzzle-landscape.webp" width="1200" height="628" alt="Meow Wishes – Trainiere dein Gehirn">
+<h2>Ein Blick ins Café</h2>
+<div class="gallery"><img src="/meow-wishes/img/de/puzzle-portrait.webp" width="720" height="900" loading="lazy" alt="Trainiere dein Gehirn – Setz jede Katze aufs richtige Kissen"><img src="/meow-wishes/img/de/win-portrait.webp" width="720" height="900" loading="lazy" alt="Löse das Rätsel – Mach alle Katzen glücklich"><img src="/meow-wishes/img/de/dressup-portrait.webp" width="720" height="900" loading="lazy" alt="Style deine Katzen – Kronen, Schleifen und Make-up"></div>
 <div class="card"><h2>Brauchst du Hilfe?</h2><p>Schreib uns an <a href="mailto:hello.manifiora@gmail.com">hello.manifiora@gmail.com</a> – wir antworten meist innerhalb weniger Tage. Wenn es um ein Rätsel geht, nenn uns bitte dein Gerätemodell und die Levelnummer.</p></div>
 <div class="card"><h2>Fragen</h2><details><summary>Wie spielt man?</summary><p>Zieh jede Katze auf ein Kissen. Tippe auf eine Katze, um ihre Wünsche zu sehen: am Fenster, weg vom Goldfischglas, neben einer Freundin … „Neben“ heißt nur die vier Seiten, nicht diagonal. Wenn alle Katzen glücklich sind, ist das Level gelöst. Jedes Rätsel hat genau eine Lösung.</p></details><details><summary>Ich komme bei einem Level nicht weiter.</summary><p>Tippe auf die Glühbirne: Ein Tipp setzt eine Katze auf ihren richtigen Platz. Weitere Tipps und Pfötchen bekommst du, wenn du Level abschließt und das tägliche Geschenk öffnest.</p></details><details><summary>Was sind Pfötchen?</summary><p>Pfötchen sind Münzen, die du beim Spielen verdienst. Gib sie im Laden für Café-Themen, Kissen und Outfits für deine Katzen aus. Mit echtem Geld kann man sie nicht kaufen.</p></details><details><summary>Wie ändere ich die Sprache?</summary><p>Öffne die Einstellungen (das Zahnrad auf dem Startbildschirm) → Sprache und wähle eine der acht Sprachen oder „Gerätesprache“.</p></details><details><summary>Geht mein Fortschritt verloren?</summary><p>Dein Fortschritt wird auf deinem Gerät gespeichert. Wenn du die App löschst, wird auch der Spielstand gelöscht – lass sie also installiert, um dein Café zu behalten.</p></details></div>
 <p><a href="privacy/">Datenschutzerklärung</a></p>

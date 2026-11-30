@@ -6,6 +6,10 @@
 <title>サポート · Meow Wishes</title>
 <meta name="description" content="どのねこにも願いがある。みんながしあわせになるように座らせてあげましょう。">
 <link rel="icon" href="/meow-wishes/icon.png">
+<meta property="og:title" content="Meow Wishes">
+<meta property="og:description" content="どのねこにも願いがある。みんながしあわせになるように座らせてあげましょう。">
+<meta property="og:image" content="https://oykuky.github.io/meow-wishes/img/ja/puzzle-landscape.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
 <style>
@@ -37,6 +41,17 @@ details{border-top:1px solid var(--line);padding:12px 0}
 details:first-of-type{border-top:0}
 summary{font-weight:800;cursor:pointer}
 footer{max-width:760px;margin:0 auto;padding:0 16px 40px;color:var(--muted);font-size:15px}
+.cta{display:inline-flex;align-items:center;gap:8px;margin:18px 0 4px;padding:14px 28px 17px;border-radius:999px;background:linear-gradient(#EF7A90,var(--primary));color:#fff;font-weight:900;font-size:19px;text-decoration:none;box-shadow:inset 0 -5px 0 #C44860,0 10px 22px rgba(217,86,111,.35)}
+.cta:active{transform:translateY(2px)}
+.banner{display:block;width:100%;height:auto;aspect-ratio:1200/628;border-radius:26px;margin:12px 0 8px;box-shadow:0 12px 30px rgba(184,115,95,.22)}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:8px 0 0}
+.gallery img{display:block;width:100%;height:auto;aspect-ratio:4/5;border-radius:22px;box-shadow:0 8px 22px rgba(184,115,95,.2);background:var(--soft)}
+@media (max-width:600px){
+  .gallery{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:78%;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 16px 14px;margin:8px -16px 0;scrollbar-width:none}
+  .gallery::-webkit-scrollbar{display:none}
+  .gallery img{scroll-snap-align:center}
+  .banner{border-radius:20px}
+}
 </style>
 </head>
 <body>
@@ -45,7 +60,11 @@ footer{max-width:760px;margin:0 auto;padding:0 16px 40px;color:var(--muted);font
 <nav><a href="/meow-wishes/ja/">サポート</a><a href="/meow-wishes/ja/privacy/">プライバシー</a></nav>
 </header>
 <main>
-<div class="hero"><img src="/meow-wishes/icon.png" alt="Meow Wishes"><h1>Meow Wishes</h1><p class="tag">どのねこにも願いがある。みんながしあわせになるように座らせてあげましょう。</p></div>
+<div class="hero"><img src="/meow-wishes/icon.png" alt="Meow Wishes"><h1>Meow Wishes</h1><p class="tag">どのねこにも願いがある。みんながしあわせになるように座らせてあげましょう。</p>
+<a class="cta" href="https://apps.apple.com/app/id6840020157">App Storeで入手</a></div>
+<img class="banner" src="/meow-wishes/img/ja/puzzle-landscape.webp" width="1200" height="628" alt="Meow Wishes – 頭の体操">
+<h2>カフェをのぞいてみよう</h2>
+<div class="gallery"><img src="/meow-wishes/img/ja/puzzle-portrait.webp" width="720" height="900" loading="lazy" alt="頭の体操 – ねこを正しいクッションへ"><img src="/meow-wishes/img/ja/win-portrait.webp" width="720" height="900" loading="lazy" alt="パズルをとこう – みんながしあわせならクリア"><img src="/meow-wishes/img/ja/dressup-portrait.webp" width="720" height="900" loading="lazy" alt="ねこをきせかえ – ティアラ、リボン、メイク"></div>
 <div class="card"><h2>お困りですか？</h2><p><a href="mailto:hello.manifiora@gmail.com">hello.manifiora@gmail.com</a> までご連絡ください。通常、数日以内にお返事します。パズルについてのご質問の場合は、お使いの端末のモデルとステージ番号もお知らせください。</p></div>
 <div class="card"><h2>よくある質問</h2><details><summary>遊び方を教えてください。</summary><p>ねこを1匹ずつクッションへドラッグします。ねこをタップすると願いが見られます：窓のそばがいい、金魚鉢から離れたい、お友だちのとなりがいい……。「となり」は上下左右の4方向だけで、ななめはふくみません。すべてのねこがしあわせになればステージクリアです。どのパズルも答えはひとつだけです。</p></details><details><summary>ステージで行き詰まってしまいました。</summary><p>電球をタップしてください。ヒントを使うと、ねこを1匹正しい場所に座らせます。ヒントとにくきゅうは、ステージをクリアしたり、今日のプレゼントを開けたりすると、さらにもらえます。</p></details><details><summary>にくきゅうとは何ですか？</summary><p>にくきゅうは、遊んで集めるコインです。「ショップ」で、カフェのテーマやクッション、ねこたちの衣装に使えます。実際のお金で購入することはできません。</p></details><details><summary>言語を変更するには？</summary><p>「せってい」（ホーム画面の歯車）→「言語」を開き、8つの言語または「端末の言語」から選んでください。</p></details><details><summary>進行状況は消えてしまいますか？</summary><p>進行状況はお使いの端末に保存されています。本アプリを削除するとセーブデータも消えてしまうので、カフェを残しておくには本アプリを削除せずにお使いください。</p></details></div>
 <p><a href="privacy/">プライバシーポリシー</a></p>

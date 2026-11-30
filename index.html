@@ -6,6 +6,10 @@
 <title>Support · Meow Wishes</title>
 <meta name="description" content="Every cat has a wish. Seat them so all of them are happy.">
 <link rel="icon" href="/meow-wishes/icon.png">
+<meta property="og:title" content="Meow Wishes">
+<meta property="og:description" content="Every cat has a wish. Seat them so all of them are happy.">
+<meta property="og:image" content="https://oykuky.github.io/meow-wishes/img/en/puzzle-landscape.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
 <style>
@@ -37,6 +41,17 @@ details{border-top:1px solid var(--line);padding:12px 0}
 details:first-of-type{border-top:0}
 summary{font-weight:800;cursor:pointer}
 footer{max-width:760px;margin:0 auto;padding:0 16px 40px;color:var(--muted);font-size:15px}
+.cta{display:inline-flex;align-items:center;gap:8px;margin:18px 0 4px;padding:14px 28px 17px;border-radius:999px;background:linear-gradient(#EF7A90,var(--primary));color:#fff;font-weight:900;font-size:19px;text-decoration:none;box-shadow:inset 0 -5px 0 #C44860,0 10px 22px rgba(217,86,111,.35)}
+.cta:active{transform:translateY(2px)}
+.banner{display:block;width:100%;height:auto;aspect-ratio:1200/628;border-radius:26px;margin:12px 0 8px;box-shadow:0 12px 30px rgba(184,115,95,.22)}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:8px 0 0}
+.gallery img{display:block;width:100%;height:auto;aspect-ratio:4/5;border-radius:22px;box-shadow:0 8px 22px rgba(184,115,95,.2);background:var(--soft)}
+@media (max-width:600px){
+  .gallery{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:78%;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 16px 14px;margin:8px -16px 0;scrollbar-width:none}
+  .gallery::-webkit-scrollbar{display:none}
+  .gallery img{scroll-snap-align:center}
+  .banner{border-radius:20px}
+}
 </style>
 </head>
 <body>
@@ -45,7 +60,11 @@ footer{max-width:760px;margin:0 auto;padding:0 16px 40px;color:var(--muted);font
 <nav><a href="/meow-wishes/">Support</a><a href="/meow-wishes/privacy/">Privacy</a></nav>
 </header>
 <main>
-<div class="hero"><img src="/meow-wishes/icon.png" alt="Meow Wishes"><h1>Meow Wishes</h1><p class="tag">Every cat has a wish. Seat them so all of them are happy.</p></div>
+<div class="hero"><img src="/meow-wishes/icon.png" alt="Meow Wishes"><h1>Meow Wishes</h1><p class="tag">Every cat has a wish. Seat them so all of them are happy.</p>
+<a class="cta" href="https://apps.apple.com/app/id6840020157">Get it on the App Store</a></div>
+<img class="banner" src="/meow-wishes/img/en/puzzle-landscape.webp" width="1200" height="628" alt="Meow Wishes – Train your brain">
+<h2>Inside the café</h2>
+<div class="gallery"><img src="/meow-wishes/img/en/puzzle-portrait.webp" width="720" height="900" loading="lazy" alt="Train your brain – Seat every cat on the right cushion"><img src="/meow-wishes/img/en/win-portrait.webp" width="720" height="900" loading="lazy" alt="Solve the puzzle – Make every cat happy to win"><img src="/meow-wishes/img/en/dressup-portrait.webp" width="720" height="900" loading="lazy" alt="Dress up your cats – Crowns, bows and makeup"></div>
 <div class="card"><h2>Need help?</h2><p>Write to us at <a href="mailto:hello.manifiora@gmail.com">hello.manifiora@gmail.com</a> — we usually answer within a few days. Please mention your device model and the level number if your question is about a puzzle.</p></div>
 <div class="card"><h2>Questions</h2><details><summary>How do I play?</summary><p>Drag each cat onto a cushion. Tap a cat to see its wishes: next to the window, away from the fish bowl, beside a friend… “Next to” means the four sides only, not diagonals. When every cat is happy, the level is solved. Every puzzle has exactly one solution.</p></details><details><summary>I’m stuck on a level.</summary><p>Tap the light bulb: a hint seats one cat in its correct place. You earn more hints and Paws by finishing levels and opening the daily gift.</p></details><details><summary>What are Paws?</summary><p>Paws are coins you earn by playing. Spend them in the Shop on café themes, cushions and outfits for your cats. They cannot be bought with real money.</p></details><details><summary>How do I change the language?</summary><p>Open Settings (the gear on the home screen) → Language, and pick one of the eight languages or “Device language”.</p></details><details><summary>Will I lose my progress?</summary><p>Your progress is saved on your device. Deleting the App deletes the save, so keep it installed to keep your café.</p></details></div>
 <p><a href="privacy/">Privacy Policy</a></p>
